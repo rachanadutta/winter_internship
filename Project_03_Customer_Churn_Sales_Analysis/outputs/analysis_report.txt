@@ -1,0 +1,17 @@
+E-COMMERCE SALES AND CUSTOMER CHURN ANALYSIS
+================================================
+Orders analysed: 3,202
+Customers analysed: 650
+Duplicate order IDs: 0
+Overall revenue: ₹11,479,874.80
+Average order value: ₹3,585.22
+Overall churn rate: 62.3%
+Highest revenue category: Fashion (₹2,887,203.95)
+Highest revenue region: West (₹3,116,758.25)
+
+Actionable recommendations:
+1. Review monthly revenue dips and align campaigns with weaker months.
+2. Prioritise retention outreach for customers inactive for more than 90 days.
+3. Study the best-performing category and region before allocating more campaign budget.
+4. Test targeted offers for at-risk customers and measure repeat purchase rate.
+5. Monitor average order value, revenue and churn monthly rather than relying on one metric.

@@ -1,0 +1,17 @@
+DECISION TREE CLASSIFIER - EVALUATION
+=====================================
+Training rows: 455
+Testing rows: 114
+Accuracy: 0.9123
+
+Classification report:
+              precision    recall  f1-score   support
+
+   malignant       0.86      0.90      0.88        42
+      benign       0.94      0.92      0.93        72
+
+    accuracy                           0.91       114
+   macro avg       0.90      0.91      0.91       114
+weighted avg       0.91      0.91      0.91       114
+
+Note: This model is for learning only and must not be used for medical decisions.
